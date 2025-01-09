@@ -2,7 +2,7 @@
 The new take on Monopoly was inspired by a streamer event like HPGolia. Now the project is just starting to be developed and there is still a lot to come.
 
 ## Database:
-![Database](https://github.com/user-attachments/assets/826af3ce-f3dd-4ebe-815e-54e2d2fd92fb)
+![Database](https://github.com/user-attachments/assets/cca733be-e1c4-4472-926a-6ae311e264c9)
 ***
 
 ## Project backend dependencies
